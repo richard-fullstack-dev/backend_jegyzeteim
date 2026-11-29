@@ -118,5 +118,7 @@ a ++i viszont előbb növeli és úgy irja ki mert elöl történik a művelet a
 Ezek ismétlődő feladatokra használhatók:
 for i : ha egy indexet akarunk ez számláló alapú
 forEach csak végigmegy az elemeket az indexet nem figyeli
+
+for ciklus az i++ után ujra kezdi a ciklust az eggyel emelt értékkel
  
 
