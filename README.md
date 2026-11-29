@@ -121,4 +121,6 @@ forEach csak végigmegy az elemeket az indexet nem figyeli
 
 for ciklus az i++ után ujra kezdi a ciklust az eggyel emelt értékkel
  
+for i az indexeléssel megy végig a lista elemein amig a ciklus feltétele véget nem ér
 
+a foreach indexelés nélkül megy végig a teljes lista elemein pl gyömölcsök. "alma", "körte" , "szilva" 
