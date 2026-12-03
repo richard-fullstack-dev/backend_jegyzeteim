@@ -124,3 +124,7 @@ for ciklus az i++ után ujra kezdi a ciklust az eggyel emelt értékkel
 for i az indexeléssel megy végig a lista elemein amig a ciklus feltétele véget nem ér
 
 a foreach indexelés nélkül megy végig a teljes lista elemein pl gyömölcsök. "alma", "körte" , "szilva" 
+
+3 típusú programozási nyelv van alap közepes és magas szintű az alap ha az bináris rendszerű a gép nyelve gépi nyelv 0 -1 számokból áll, a közepes az például a c és a C plusz plusz a magas szintű az áll legközelebb az emberi nyelvhez ott már konkrét angol kifejezések és szókapcsolatok is vannak ilyen a java python meg a  pascal 
+
+
